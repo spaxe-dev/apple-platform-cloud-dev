@@ -17,6 +17,10 @@ and what remains unverified. Run logs are on GitHub at
 | Release validation + offline-clean rebuild | [50162640827](https://github.com/spaxe-dev/apple-platform-cloud-dev/actions/runs/50162640827) | `xcode-27` | **Success**, 2m24s: `Verdict: PASS`, 18 checks, 0 warnings, 0 failures, 35 entries, 20,982 bytes, SHA-256 `6298a575b701af11d36dc3be299ab527e1e0a8c79532c8933463074e65991541`; offline-clean rebuild succeeded |
 | Blacksmith live job | — | — | **Not executed** (no account/app). Configuration and billing verified from docs only |
 
+A final CI run on the last code/workflow commit (docs-only follow-up `f3ccfdf`) also passed:
+[50165187189](https://github.com/spaxe-dev/apple-platform-cloud-dev/actions/runs/50165187189)
+— Linux 9/9, Windows 9/9, Xcode 27 build + 2/2 simulator unit tests, 7m12s total.
+
 ### Final CI run 50162608831 — **all jobs passed on Xcode 27**
 
 Run window 21:32:10–21:38:31 UTC (6m21s). Run on the final commit with
